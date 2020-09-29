@@ -15,31 +15,20 @@
 
 ## Videos: 
 
-
-![insert a value:](https://youtu.be/wcr-jeQlu10)
-
+[https://youtu.be/wcr-jeQlu10](Insert "what")
 
 
-
-![search for value:](https://youtu.be/wcr-jeQlu10)
-
+[https://youtu.be/3ZVU4vAFAuI](Delete "the")
 
 
-
-![delete the](https://youtu.be/3ZVU4vAFAuI)
-
+[https://youtu.be/b1c60mnvowc](Delete "there")
 
 
-![delete there](https://youtu.be/b1c60mnvowc)
-
-
-
-![search "the"](https://youtu.be/RfUqu1PSJdc)
+[https://youtu.be/RfUqu1PSJdc](Search "the")
 
 
 
 
-![insert "what"](https://youtu.be/wcr-jeQlu10)
 
 
 
