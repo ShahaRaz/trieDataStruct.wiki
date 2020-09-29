@@ -15,16 +15,14 @@
 
 ## Videos: 
 
-[https://youtu.be/wcr-jeQlu10](Insert "what")
+[Insert "what"](https://youtu.be/wcr-jeQlu10)
 
 
-[https://youtu.be/3ZVU4vAFAuI](Delete "the")
+[Delete "the"](https://youtu.be/3ZVU4vAFAuI)
 
+[Delete "there"](https://youtu.be/b1c60mnvowc)
 
-[https://youtu.be/b1c60mnvowc](Delete "there")
-
-
-[https://youtu.be/RfUqu1PSJdc](Search "the")
+[Search "the"](https://youtu.be/RfUqu1PSJdc)
 
 
 
